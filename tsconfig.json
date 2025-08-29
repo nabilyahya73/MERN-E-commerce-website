@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    /* File paths */
+    "esModuleInterop": true,
+    "rootDir": "./src",        // where your .ts files are
+    "outDir": "./dist",        // compiled JS output
+
+    /* Module settings */
+    "target": "es2019",        // modern but stable for Node
+    "module": "commonjs",      // Node.js default
+    "moduleResolution": "node",
+
+    /* Types */
+    "types": ["node"],
+
+    /* Output */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    /* Strict type checking */
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"],          // only compile src/
+  "exclude": ["node_modules"]  // ignore node_modules
+}
